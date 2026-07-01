@@ -1,5 +1,6 @@
 {
   "name": "Pitbook",
+  "theme": "mint",
   "logo": {
     "dark": "/logo/pitbook-dark.svg",
     "light": "/logo/pitbook-light.svg"
