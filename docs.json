@@ -7,7 +7,10 @@
     "light": "#ff1a3d",
     "dark": "#a0001f"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/favicon.svg",
+    "dark": "/images/favicon.svg"
+  },
   "navigation": {
     "pages": [
       {
@@ -32,8 +35,8 @@
     ]
   },
   "logo": {
-    "light": "/logo/dark.svg",
-    "dark": "/logo/light.svg"
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
   },
   "footer": {
     "socials": {
