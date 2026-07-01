@@ -1,0 +1,27 @@
+{
+  "name": "Pitbook",
+  "logo": {
+    "dark": "/logo/pitbook-dark.svg",
+    "light": "/logo/pitbook-light.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#e8002d",
+    "light": "#ff1a3d",
+    "dark": "#a0001f"
+  },
+  "navigation": [
+    {
+      "group": "Lap 1",
+      "pages": ["getting-started", "the-drivers"]
+    },
+    {
+      "group": "Regulation Book",
+      "pages": ["understanding-the-car-2026"]
+    },
+    {
+      "group": "Teams",
+      "pages": ["teams-history"]
+    }
+  ]
+}
