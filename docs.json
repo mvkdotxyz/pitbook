@@ -17,6 +17,18 @@
           "quickstart"
         ]
       }
+    ],
+    "groups": [
+      {
+        "group": "Lap 1",
+        "icon": "star",
+        "expanded": true,
+        "public": true,
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      }
     ]
   },
   "logo": {
