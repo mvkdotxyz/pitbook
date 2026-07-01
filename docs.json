@@ -1,28 +1,46 @@
 {
-  "name": "Pitbook",
+  "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "logo": {
-    "dark": "/logo/pitbook-dark.svg",
-    "light": "/logo/pitbook-light.svg"
-  },
-  "favicon": "/favicon.svg",
+  "name": "Pitbook",
   "colors": {
     "primary": "#e8002d",
     "light": "#ff1a3d",
     "dark": "#a0001f"
   },
-  "navigation": [
-    {
-      "group": "Lap 1",
-      "pages": ["getting-started", "the-drivers"]
-    },
-    {
-      "group": "Regulation Book",
-      "pages": ["understanding-the-car-2026"]
-    },
-    {
-      "group": "Teams",
-      "pages": ["teams-history"]
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "pages": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://app.mintlify.com"
     }
-  ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
 }
