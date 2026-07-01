@@ -8,7 +8,7 @@
     "dark": "#a0001f"
   },
   "favicon": {
-    "light": "/favicon.svg",
+    "light": "/images/favicon.svg",
     "dark": "/images/favicon.svg"
   },
   "navigation": {
